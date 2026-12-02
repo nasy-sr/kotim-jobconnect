@@ -34,3 +34,12 @@ app/src/main/java/com/example/kotimjobconnect/
 `-- Models/
     |-- Job.java
     `-- User.java
+
+## Setup Notes
+
+To run this project locally in Android Studio:
+
+1. Clone this repository.
+2. Create a Firebase project, enable **Firebase Authentication** and **Cloud Firestore**, and place your `google-services.json` file inside the `app/` directory.
+3. Add your own Google Maps API key and ImgBB API key to your local configuration before building.
+4. Sync Gradle and run the app on an Android device or emulator.
