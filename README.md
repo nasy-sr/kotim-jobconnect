@@ -13,6 +13,10 @@ Built in 2025 as a Programming Language final project at the Information Systems
 - Prefix-based job search by title
 - User profile screen with camera integration and Firebase Storage photo upload
 
+## Download
+
+Download the latest Android APK from [GitHub Releases (v1.0.0)](https://github.com/nasy-sr/kotim-jobconnect/releases/tag/v1.0.0) (`Kotim.JobConnect.apk`, 8.86 MB).
+
 ## Screenshots
 
 | Splash | Login | Register | Home |
