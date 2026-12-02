@@ -34,6 +34,7 @@ app/src/main/java/com/example/kotimjobconnect/
 `-- Models/
     |-- Job.java
     `-- User.java
+```
 
 ## Setup Notes
 
