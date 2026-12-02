@@ -1,25 +1,23 @@
 # Kotim JobConnect
 
-An Android job platform application connecting job seekers and job providers in East Kotawaringin (Kotawaringin Timur), Central Kalimantan, Indonesia.
+An Android job platform application designed to help residents of East Kotawaringin (Kotawaringin Timur), Central Kalimantan, Indonesia find local and informal workers (such as daily laborers, handymen, and local service providers) quickly and affordably.
 
-Built in 2025 by a team of 3 as a Programming Language final project, with equal contributions across planning, UI/UX design, implementation, and testing.
+Built in 2025 as a Programming Language final project at the Information Systems Study Program, Faculty of Computer Science, Universitas Darwan Ali.
 
 ## Features
 
-- User registration and login with Firebase Authentication
+- Splash screen with automatic login session check
+- User registration, login, and logout using Firebase Authentication
 - Real-time job posting and job listings powered by Cloud Firestore
-- Case-insensitive job search
-- Job location display on Google Maps with Geocoder support
-- Profile photo upload from camera or gallery via ImgBB API
-- Light and dark theme support
+- Job detail page displaying category, description, location, poster info, and formatted posting date
+- Prefix-based job search by title
+- User profile screen with camera integration and Firebase Storage photo upload
 
 ## Tech Stack
 
 - **Language & IDE:** Java, Android Studio
-- **Backend & Database:** Firebase Authentication, Cloud Firestore
-- **Maps & Location:** Google Maps SDK, Geocoder
-- **Networking & Media:** ImgBB API, OkHttp, Glide
-- **UI:** Material Components for Android
+- **Backend & Database:** Firebase Authentication, Cloud Firestore, Firebase Storage
+- **Media & UI:** Glide, Material Components for Android, RecyclerView
 
 ## Project Structure
 
@@ -36,11 +34,20 @@ app/src/main/java/com/example/kotimjobconnect/
     `-- User.java
 ```
 
+*Note: Additional screens documented in the final project report (`SplashActivity`, `DetailActivity`, and `ProfileActivity`) reflect the extended course submission build; `MapActivity` was deferred to prioritize core functionality.*
+
 ## Setup Notes
 
 To run this project locally in Android Studio:
 
 1. Clone this repository.
-2. Create a Firebase project, enable **Firebase Authentication** and **Cloud Firestore**, and place your `google-services.json` file inside the `app/` directory.
-3. Add your own Google Maps API key and ImgBB API key to your local configuration before building.
-4. Sync Gradle and run the app on an Android device or emulator.
+2. Create a Firebase project, enable **Firebase Authentication**, **Cloud Firestore**, and **Firebase Storage**, then place your `google-services.json` file inside the `app/` directory.
+3. Sync Gradle and run the app on an Android device or emulator.
+
+## Team
+
+Developed collaboratively by Group 3 (Information Systems, Universitas Darwan Ali) with equal contributions across planning, UI/UX design, implementation, and testing:
+
+- Nasywa Salsabiila Romadhona
+- Setiandi Dwi Nugroho
+- M. Nurraditya
