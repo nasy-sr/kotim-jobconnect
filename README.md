@@ -13,6 +13,16 @@ Built in 2025 as a Programming Language final project at the Information Systems
 - Prefix-based job search by title
 - User profile screen with camera integration and Firebase Storage photo upload
 
+## Screenshots
+
+| Splash | Login | Register | Home |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/splash.jpg" width="180" alt="Splash Screen" /> | <img src="screenshots/login.jpg" width="180" alt="Login Screen" /> | <img src="screenshots/register.jpg" width="180" alt="Register Screen" /> | <img src="screenshots/home.jpg" width="180" alt="Home Screen" /> |
+
+| Job Detail & Map | Add Job | Profile | Edit Profile |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/detail-map.jpg" width="180" alt="Job Detail and Map Screen" /> | <img src="screenshots/add-job.jpg" width="180" alt="Add Job Screen" /> | <img src="screenshots/profile.jpg" width="180" alt="Profile Screen" /> | <img src="screenshots/edit-profile.jpg" width="180" alt="Edit Profile Screen" /> |
+
 ## Tech Stack
 
 - **Language & IDE:** Java, Android Studio
